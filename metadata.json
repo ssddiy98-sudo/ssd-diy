@@ -1,0 +1,8 @@
+{
+  "name": "SSD. DIY COLORS",
+  "description": "Creative studio brand specializing in resin moulds, DIY painting figurines, fruit-shaped craft items, handmade home décor, and personalized gifts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
